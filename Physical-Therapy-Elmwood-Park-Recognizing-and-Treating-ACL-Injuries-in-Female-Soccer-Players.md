@@ -2,7 +2,7 @@ Soccer is a popular sport for both men and women. But for women, it's especially
 
 ACL injuries are common among female soccer players because they're more frequent than injuries to other knee ligaments. They can occur during practice or during games when players slide into each other during play or when they land awkwardly from a jump or dive for the ball. If you suspect that you've injured your ACL, it's important to seek medical attention as soon as possible so that proper **[Physical Therapy Elmwood Park](https://paramusptnj.com/physical-therapy-elmwood-park-nj.html)** treatment can begin right away--before any further damage occurs!
 
-**Treatment Options for ACL Injuries**
+Treatment Options for ACL Injuries
 
 If you injure your knee while playing soccer or are experiencing symptoms of an ACL injury, you should visit a Physical Therapy Elmwood Park right away. Immediate care can help determine the severity of the injury and ensure you get the right care to avoid more serious complications.
 
@@ -26,13 +26,15 @@ The best way to avoid another ACL tear is by strengthening your muscles around t
 
 If you're recovering from an ACL injury, you'll likely be given a list of things to avoid. These instructions often involve avoiding Physical Therapy Elmwood Park activity, which can mean that you can't play soccer for a while. Following those instructions is essential for a speedy recovery and getting back to your sport sooner. Even after you recover, you should still take steps to avoid another injury in the future.
 
-**Our Location: **
+Our Location: 
 
 **[Paramus Physical Therapy](https://www.paramusptnj.com/)**
+
 12 N State Route 17 Suite 118 Paramus, NJ 07652
 
 Phone / Fax : (201) 535-4145  
 E: **[info@paramusptnj.com](mailto:info@paramusptnj.com)**
 
 Monday-Friday 8:00 am - 8:00 pm
+
 Saturday Call In For Availability!
